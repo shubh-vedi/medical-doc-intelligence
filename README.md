@@ -23,7 +23,7 @@ A **Multimodal RAG (Retrieval-Augmented Generation)** application designed for h
 
 1.  **Clone the repository**:
     ```bash
-    git clone <repository-url>
+    git clone https://github.com/shubh-vedi/medical-doc-intelligence.git
     cd medical-doc-intelligence
     ```
 
@@ -68,7 +68,6 @@ A **Multimodal RAG (Retrieval-Augmented Generation)** application designed for h
 Since real patient data is private, we have provided tools to help you test:
 
 *   **`DATA_SOURCES.md`**: Links to open-source datasets (MTSamples, NIH X-Rays).
-*   **Synthetic Generator**: Run `python generate_sample_data.py` to generate a realistic mock patient PDF with charts.
-
+  
 ## ⚠️ Disclaimer
 This tool is for **demonstration and research purposes only**. It is not a medical device and should not be used for clinical diagnosis or treatment decisions.
